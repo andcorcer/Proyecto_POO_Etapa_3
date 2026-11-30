@@ -12,4 +12,4 @@
 
 **Brigada:** 6  
 
-Link a archivo LaTeX ``
+Link a archivo LaTeX `https://www.overleaf.com/project/6b0db0d54e2c247595c72dfe/share#b29ad2cfb411b7c2afc3dfa9f7b5b092c2c0ac988b223056`
